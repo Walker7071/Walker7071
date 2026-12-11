@@ -25,6 +25,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[FlightTracker](https://github.com/Walker7071/flight-tracker)** | Flight price tracker: search a route, follow its price history and set a limit. A background monitor re-checks watched routes and notifies you live in the browser and by e-mail when the fare drops. Swappable price sources (demo simulator or real Aviasales data). | Java 21, Spring Boot, PostgreSQL, Flyway, JWT, SSE, React, TypeScript, Docker Compose, GitHub Actions |
 | **[Stock Market](https://github.com/Walker7071/stock-market)** | Highly available stock-trading REST API: two instances behind an Nginx load balancer that keeps working when one node is killed. Optimistic locking prevents double-spending. | Java 21, Spring Boot, PostgreSQL, Docker Compose, Nginx |
 | **[Campaign Hub](https://github.com/Walker7071/campaign-manager-project)** · [🌐 live demo](https://campaign-manager-project.vercel.app) | Full-stack app for marketing campaigns and an operating budget, with business rules enforced on the server. Deployed in the cloud. | Spring Boot, Hibernate, React, Material UI, Vercel, Render |
 | **[Planner](https://github.com/Walker7071/my-planner-app)** | Task manager with a Kanban board, Pomodoro timer, calendar and charts. Secured with Spring Security and JWT, available as a standalone desktop-style app. | Spring Boot, Spring Security, JWT, React, H2 |
