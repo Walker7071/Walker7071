@@ -25,20 +25,20 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Stockmarket](https://github.com/Walker7071/Stockmarket)** | Highly available stock-trading REST API: two instances behind an Nginx load balancer that keeps working when one node is killed. Optimistic locking prevents double-spending. | Java 21, Spring Boot, PostgreSQL, Docker Compose, Nginx |
+| **[Stock Market](https://github.com/Walker7071/stock-market)** | Highly available stock-trading REST API: two instances behind an Nginx load balancer that keeps working when one node is killed. Optimistic locking prevents double-spending. | Java 21, Spring Boot, PostgreSQL, Docker Compose, Nginx |
 | **[Campaign Hub](https://github.com/Walker7071/campaign-manager-project)** · [🌐 live demo](https://campaign-manager-project.vercel.app) | Full-stack app for marketing campaigns and an operating budget, with business rules enforced on the server. Deployed in the cloud. | Spring Boot, Hibernate, React, Material UI, Vercel, Render |
 | **[Planner](https://github.com/Walker7071/my-planner-app)** | Task manager with a Kanban board, Pomodoro timer, calendar and charts. Secured with Spring Security and JWT, available as a standalone desktop-style app. | Spring Boot, Spring Security, JWT, React, H2 |
-| **[Payment Optimizer](https://github.com/Walker7071/Payment-Optimizer)** | Command-line tool that picks the cheapest way to pay for a set of orders, respecting discounts and limits. | Java 21, Maven, Jackson, JUnit 5 |
-| **[Geometry Project](https://github.com/Walker7071/Geometry-Project)** | 2D space shooter whose collisions are built on convex hulls (Jarvis march) and segment intersections. | Java 21, JavaFX, JUnit 5 |
+| **[Payment Optimizer](https://github.com/Walker7071/payment-optimizer)** | Command-line tool that picks the cheapest way to pay for a set of orders, respecting discounts and limits. | Java 21, Maven, Jackson, JUnit 5 |
+| **[Geometry Project](https://github.com/Walker7071/geometry-project)** | 2D space shooter whose collisions are built on convex hulls (Jarvis march) and segment intersections. | Java 21, JavaFX, JUnit 5 |
 
 ### More projects
 
 | Project | Area | Stack |
 |---|---|---|
-| **[GAME-STUDIO](https://github.com/Walker7071/GAME-STUDIO)** | Game development | C++, SFML |
-| **[SMSapp](https://github.com/Walker7071/SMSapp)** | Android app | Kotlin, Gradle |
-| **[Traffic lights classification](https://github.com/Walker7071/Traffic_lights_classification)** | Computer vision / AI coursework | Python |
-| **[LibraryDB](https://github.com/Walker7071/LibraryDB)** | Database basics | Python |
+| **[Game Studio](https://github.com/Walker7071/game-studio)** | Game development | C++, SFML |
+| **[SMS app](https://github.com/Walker7071/sms-app)** | Android app | Kotlin, Gradle |
+| **[Traffic lights classification](https://github.com/Walker7071/traffic-lights-classification)** | Computer vision / AI coursework | Python |
+| **[Library DB](https://github.com/Walker7071/library-db)** | Database basics | Python |
 
 More on my [portfolio website](https://adrian-baca-portfolio.vercel.app).
 
